@@ -1,16 +1,18 @@
-## Hi there 👋
+<div align="center">
+  <img src="./github-header-banner.png" alt="SantriBadeur Banner" width="800" />
 
-<!--
-**SantriBadeur/SantriBadeur** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br>
+  <br />
 
-Here are some ideas to get you started:
+  <p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Garamond&size=40&duration=3000&color=C70000&center=true&vCenter=true&width=600&lines=Santri+Badeur+...;Alone+but+not+Lonely;Speak+good+or+remain+silent;" />
+</p>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+---
+
+
+<p align="center">
+  <i><font color="#C70000">"The learning process never ends. Do not fear making mistakes, for that is how better code is created."</font></i>
+</p>
